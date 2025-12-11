@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1765285127812,
+      "tag": "0000_tough_wild_pack",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1766145600000,
+      "tag": "0001_remove_pitch_zone_requirement",
+      "breakpoints": false
+    }
+  ]
+}
